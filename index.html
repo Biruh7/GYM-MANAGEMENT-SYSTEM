@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home - Dedication Fitness Center</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">DEDICATION <span>FITNESS</span></a>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="#schedule">Classes</a>
+            <a href="#plans">Plans</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#contact">Contact</a>
+            <a href="login.html">Admin login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Build the body. <span>Earn the dedication.</span></h1>
+        <p>Modern equipment, certified trainers and a community that shows up every day. Your first step starts here.
+        </p>
+        <div>
+            <a href="#plans" class="btn">See membership plans</a>
+            <a href="#bmi" class="btn btn-outline">Check your BMI</a>
+        </div>
+    </section>
+
+    <section class="strip">
+        <div><b><span class="count" data-target="500">0</span>+</b>Members</div>
+        <div><b><span class="count" data-target="15">0</span></b>Certified trainers</div>
+        <div><b><span class="count" data-target="40">0</span>+</b>Weekly classes</div>
+        <div><b><span class="count" data-target="16">0</span></b>Hours open daily</div>
+    </section>
+
+    <section class="section">
+        <h2>Inside the gym</h2>
+        <p class="sub">Free weights, cardio zone and group classes under one roof.</p>
+        <div class="photos">
+            <div class="photo"
+                style="background-image:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80')">
+            </div>
+            <div class="photo"
+                style="background-image:url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80')">
+            </div>
+            <div class="photo"
+                style="background-image:url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&q=80')">
+            </div>
+        </div>
+    </section>
+
+    <section class="section dark" id="plans">
+        <h2>Membership plans</h2>
+        <p class="sub">Pick the plan that fits your goal. Pay once, train all period.</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Monthly</h3>
+                <div class="price">1,500 ETB</div>
+                <ul>
+                    <li>30 days access</li>
+                    <li>Gym floor and cardio</li>
+                    <li>Free locker</li>
+                </ul>
+                <a href="#contact" class="btn">Join now</a>
+            </div>
+            <div class="card featured">
+                <h3>Quarterly</h3>
+                <div class="price">4,000 ETB</div>
+                <ul>
+                    <li>90 days access</li>
+                    <li>Everything in Monthly</li>
+                    <li>1 personal training session</li>
+                </ul>
+                <a href="#contact" class="btn">Join now</a>
+            </div>
+            <div class="card">
+                <h3>Yearly</h3>
+                <div class="price">14,000 ETB</div>
+                <ul>
+                    <li>365 days access</li>
+                    <li>Everything in Quarterly</li>
+                    <li>Free towel service</li>
+                </ul>
+                <a href="#contact" class="btn">Join now</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="schedule">
+        <h2>Class schedule</h2>
+        <p class="sub">Pick a day to see what is on.</p>
+        <div class="tabs">
+            <button class="on" onclick="showSchedule('Mon', this)">Mon</button>
+            <button onclick="showSchedule('Tue', this)">Tue</button>
+            <button onclick="showSchedule('Wed', this)">Wed</button>
+            <button onclick="showSchedule('Thu', this)">Thu</button>
+            <button onclick="showSchedule('Fri', this)">Fri</button>
+            <button onclick="showSchedule('Sat', this)">Sat</button>
+        </div>
+        <ul class="class-list" id="classList"></ul>
+    </section>
+
+    <section class="section dark" id="trainers">
+        <h2>Meet our trainers</h2>
+        <p class="sub">Real coaches who care about your progress.</p>
+        <div class="cards" id="trainerCards"></div>
+    </section>
+
+    <section class="section" id="bmi">
+        <h2>BMI calculator</h2>
+        <p class="sub">A quick check of where you are today.</p>
+        <div class="bmi-box">
+            <form id="bmiForm">
+                <input type="number" id="height" placeholder="Height in cm" min="100" max="250" required>
+                <input type="number" id="weight" placeholder="Weight in kg" min="30" max="300" required>
+                <button class="btn" type="submit">Calculate</button>
+            </form>
+            <div id="bmiResult"></div>
+        </div>
+    </section>
+
+    <section class="section dark">
+        <h2>Questions</h2>
+        <p class="sub">Quick answers before you join.</p>
+        <div class="faq">
+            <details>
+                <summary>What are your opening hours?</summary>
+                <p>We are open every day from 6am to 10pm.</p>
+            </details>
+            <details>
+                <summary>Can I bring a friend?</summary>
+                <p>Yes. Every member gets one free guest pass each month.</p>
+            </details>
+            <details>
+                <summary>Do I need to book a class?</summary>
+                <p>No. Just arrive 10 minutes early. Classes are first come, first served.</p>
+            </details>
+            <details>
+                <summary>Can I renew my plan early?</summary>
+                <p>Yes. Early renewals keep your remaining days and add the new period on top.</p>
+            </details>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Join or ask us anything</h2>
+        <p class="sub">Leave your number and we will call you back.</p>
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="cName" placeholder="Your name" required>
+            <input type="text" id="cPhone" placeholder="Phone number" required>
+            <textarea id="cMsg" placeholder="Which plan are you interested in?" required></textarea>
+            <button class="btn" type="submit">Send message</button>
+        </form>
+        <p id="thanks"></p>
+    </section>
+
+    <footer>
+        <p>Dedication Fitness Center - BahirDar, Ethiopia</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

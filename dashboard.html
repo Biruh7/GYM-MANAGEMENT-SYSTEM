@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Dedication Fitness Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-admin="yes">
+  <header class="navbar">
+    <a href="index.html" class="logo">DEDICATION <span>FITNESS</span></a>
+    <nav>
+      <a href="index.html">Website</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="members.html" >Members</a>
+      <a href="payments.html" >Payments</a>
+      <a href="attendance.html" >Attendance</a>
+      <a href="trainers.html" >Trainers</a>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+  <section class="page-head"><h1>Dashboard</h1><p id="hello"></p></section>
+
+  <main class="page">
+    <div class="stat-grid">
+      <div class="stat"><b id="total">0</b>Total members</div>
+      <div class="stat"><b id="active">0</b>Active members</div>
+      <div class="stat"><b id="expired">0</b>Expired members</div>
+      <div class="stat"><b id="visits">0</b>Check-ins today</div>
+      <div class="stat"><b id="income">0</b>Total income</div>
+      <div class="stat"><b id="enquiries">0</b>Enquiries</div>
+    </div>
+
+    <div class="box">
+      <h2>Check-ins in the last 7 days</h2>
+      <div class="chart" id="chart"></div>
+    </div>
+
+    <div class="two">
+      <div class="box"><h2>Expiring this week</h2><ul class="mini-list" id="soon"></ul></div>
+      <div class="box"><h2>Latest enquiries</h2><ul class="mini-list" id="messages"></ul></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

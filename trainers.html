@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trainers - Dedication Fitness Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-admin="yes">
+  <header class="navbar">
+    <a href="index.html" class="logo">DEDICATION <span>FITNESS</span></a>
+    <nav>
+      <a href="index.html">Website</a>
+      <a href="dashboard.html" >Dashboard</a>
+      <a href="members.html" >Members</a>
+      <a href="payments.html" >Payments</a>
+      <a href="attendance.html" >Attendance</a>
+      <a href="trainers.html" class="active">Trainers</a>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+  <section class="page-head"><h1>Trainers</h1><p id="sub">Trainers added here also appear on the public website.</p></section>
+
+  <main class="page">
+    <div class="box">
+      <h2>Add a trainer</h2>
+      <form id="trainerForm">
+        <input type="text" id="tName" placeholder="Full name" required>
+        <input type="text" id="tSpec" placeholder="Speciality, e.g. Boxing" required>
+        <input type="text" id="tPhone" placeholder="Phone number" required>
+        <button class="btn" type="submit">Save trainer</button>
+      </form>
+    </div>
+    <div class="cards" id="trainerList"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

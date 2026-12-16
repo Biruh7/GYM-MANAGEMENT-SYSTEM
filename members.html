@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Members - Dedication Fitness Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-admin="yes">
+  <header class="navbar">
+    <a href="index.html" class="logo">DEDICATION <span>FITNESS</span></a>
+    <nav>
+      <a href="index.html">Website</a>
+      <a href="dashboard.html" >Dashboard</a>
+      <a href="members.html" class="active">Members</a>
+      <a href="payments.html" >Payments</a>
+      <a href="attendance.html" >Attendance</a>
+      <a href="trainers.html" >Trainers</a>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+  <section class="page-head"><h1>Members</h1><p id="sub">Add, search and manage your gym members.</p></section>
+
+  <main class="page">
+    <div class="box">
+      <h2>Add a new member</h2>
+      <form id="memberForm">
+        <input type="text" id="name" placeholder="Full name" required>
+        <input type="text" id="phone" placeholder="Phone number" required>
+        <select id="plan"><option>Monthly</option><option>Quarterly</option><option>Yearly</option></select>
+        <input type="date" id="start" required>
+        <button class="btn" type="submit">Save member</button>
+      </form>
+    </div>
+
+    <div class="box">
+      <h2>All members <small id="count" style="color:#6b7280;font-family:sans-serif;text-transform:none"></small></h2>
+      <div class="tabs">
+        <button class="on" onclick="setFilter('all', this)">All</button>
+        <button onclick="setFilter('active', this)">Active</button>
+        <button onclick="setFilter('soon', this)">Expiring soon</button>
+        <button onclick="setFilter('expired', this)">Expired</button>
+      </div>
+      <input type="search" id="search" placeholder="Search by name..." style="margin-bottom:15px; width:100%">
+      <div class="table-wrap">
+        <table>
+          <tr><th>Name</th><th>Phone</th><th>Plan</th><th>Expires</th><th>Days left</th><th>Status</th><th></th></tr>
+          <tbody id="memberTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payments - Dedication Fitness Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-admin="yes">
+  <header class="navbar">
+    <a href="index.html" class="logo">DEDICATION <span>FITNESS</span></a>
+    <nav>
+      <a href="index.html">Website</a>
+      <a href="dashboard.html" >Dashboard</a>
+      <a href="members.html" >Members</a>
+      <a href="payments.html" class="active">Payments</a>
+      <a href="attendance.html" >Attendance</a>
+      <a href="trainers.html" >Trainers</a>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+  <section class="page-head"><h1>Payments</h1><p id="sub">Renew memberships and see every payment.</p></section>
+
+  <main class="page">
+    <div class="two">
+      <div class="box">
+        <h2>Renew a membership</h2>
+        <form id="payForm">
+          <select id="payMember"></select>
+          <select id="payPlan"><option>Monthly</option><option>Quarterly</option><option>Yearly</option></select>
+          <p style="width:100%">Amount to pay: <span class="big" id="amount">0</span></p>
+          <button class="btn" type="submit">Pay and renew</button>
+        </form>
+      </div>
+      <div class="box">
+        <h2>Total income</h2>
+        <p class="big" id="payTotal" style="font-size:3rem">0</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Payment history</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Member</th><th>Plan</th><th>Amount</th><th>Date</th></tr>
+          <tbody id="payTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
